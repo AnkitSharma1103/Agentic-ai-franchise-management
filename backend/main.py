@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from auth import auth_router
 from agents import ai_router
 
-app = FastAPI(title="Salon FranchiseOps Agentic AI API", version="1.0.0")
+app = FastAPI(title="Salon BranchIQ Agentic AI API", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -21,7 +21,7 @@ app.include_router(ai_router)
 def root():
     return {
         "status": "online",
-        "service": "Salon FranchiseOps Agentic AI Backend",
+        "service": "Salon BranchIQ Agentic AI Backend",
         "docs": "/docs",
     }
 

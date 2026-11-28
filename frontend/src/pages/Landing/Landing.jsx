@@ -123,8 +123,8 @@ export default function Landing() {
 
       <section id="about" className="mx-auto grid max-w-7xl scroll-mt-16 gap-12 px-5 py-20 lg:grid-cols-2">
         <div>
-          <h2 className="text-3xl font-bold tracking-tight">Why FranchiseAI</h2>
-          <p className="mt-4 text-muted">Franchise owners juggle spreadsheets, chat groups and gut feeling. FranchiseAI brings branch data, people and predictions into one workspace, so decisions rest on what is actually happening.</p>
+          <h2 className="text-3xl font-bold tracking-tight">Why BranchIQ</h2>
+          <p className="mt-4 text-muted">Franchise owners juggle spreadsheets, chat groups and gut feeling. BranchIQ brings branch data, people and predictions into one workspace, so decisions rest on what is actually happening.</p>
           <p className="mt-4 text-sm text-muted">This is a frontend demonstration. Data shown is simulated, and every integration point is ready for a real backend, AI agents and ML models.</p>
         </div>
         <ul className="space-y-3">
@@ -144,7 +144,7 @@ export default function Landing() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-8 text-sm text-muted sm:flex-row">
           <Logo />
           <div className="flex gap-6">{NAV.map(([l, h]) => <a key={l} href={h} className="hover:text-ink">{l}</a>)}<Link to="/login" className="hover:text-ink">Login</Link></div>
-          <p>© {new Date().getFullYear()} FranchiseAI</p>
+          <p>© {new Date().getFullYear()} BranchIQ</p>
         </div>
       </footer>
     </div>
@@ -165,7 +165,7 @@ function DashboardPreview() {
     <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.15 }}
       className="flex overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_60px_-20px_rgba(23,23,47,.3)]" aria-label="Dashboard preview">
       <div className="hidden w-36 shrink-0 bg-navy p-4 text-xs text-white/70 sm:block">
-        <p className="mb-4 font-bold text-white">FranchiseAI</p>
+        <p className="mb-4 font-bold text-white">BranchIQ</p>
         {['Dashboard', 'Branches', 'Sales', 'Customers', 'AI Agents'].map((n, i) => <p key={n} className={`mb-1.5 rounded-lg px-2.5 py-2 ${i === 0 ? 'bg-primary text-white' : ''}`}>{n}</p>)}
       </div>
       <div className="min-w-0 flex-1 p-4 sm:p-5">

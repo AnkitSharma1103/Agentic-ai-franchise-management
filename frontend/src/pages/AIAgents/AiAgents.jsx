@@ -12,7 +12,7 @@ export default function AIAgents() {
   const [messages, setMessages] = useState([
     {
       role: 'agent',
-      text: `Hello ${user?.name?.split(' ')[0] || 'there'}! I am your Salon FranchiseOps AI Assistant (logged in as ${user?.role || 'OWNER'}). Ask me about salon branch sales, ML anomaly alerts, or stylist salaries.`,
+      text: `Hello ${user?.name?.split(' ')[0] || 'there'}! I am your Salon BranchIQ AI Assistant (logged in as ${user?.role || 'OWNER'}). Ask me about salon branch sales, ML anomaly alerts, or stylist salaries.`,
     },
   ])
   const [overview, setOverview] = useState({ sales_ml: [], payroll: [] })
