@@ -1,4 +1,4 @@
-import { MANAGER_DEFAULT } from '../config/permissions'
+﻿import { MANAGER_DEFAULT } from '../config/permissions'
 export const wait = (ms = 500) => new Promise((r) => setTimeout(r, ms))
 export const fail = (status, message) => Object.assign(new Error(message), { status, mock: true })
 export const safeUser = ({ password, ...u }) => u
@@ -16,6 +16,6 @@ export function requireUser(db) {
 }
 export function requireOwner(db) {
   const u = requireUser(db)
-  if (u.role !== 'OWNER') throw fail(403, 'Only the business owner can do this.')
+  if (!['OWNER', 'COMPANY_OWNER', 'FRANCHISE_OWNER'].includes(u.role)) throw fail(403, 'Only the business owner can do this.')
   return u
 }
